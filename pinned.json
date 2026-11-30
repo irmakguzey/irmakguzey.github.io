@@ -28,7 +28,7 @@
     "description": "Official implementation of the project HuDOR: Bridging the Human to Robot Dexterity Gap through Object-Oriented Rewards project. Website: https://object-rewards.github.io ",
     "homepage": "",
     "stars": 38,
-    "forks": 3,
+    "forks": 4,
     "language": "Python",
     "languageColor": "#3572A5"
   },
