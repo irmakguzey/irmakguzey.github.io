@@ -6,7 +6,7 @@
     "description": "Official implementation of Dexterity from Smart Lenses Multi-Fingered Robot Manipulation with In-the-Wild Human Demonstrations. Project website https://aina-robot.github.io/. ",
     "homepage": "https://aina-robot.github.io/",
     "stars": 60,
-    "forks": 4,
+    "forks": 5,
     "language": "Python",
     "languageColor": "#3572A5"
   },
@@ -50,7 +50,7 @@
     "description": "Code base for See to Touch project: https://see-to-touch.github.io/",
     "homepage": "",
     "stars": 55,
-    "forks": 7,
+    "forks": 8,
     "language": "Python",
     "languageColor": "#3572A5"
   }
